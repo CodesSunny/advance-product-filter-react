@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+
+*{
+  box-sizing: border-box;
+  font-family: sans-serif, halvetica;
+}
+
+li{
+  list-style: none;
+}
+
+
+a{
+  text-decoration: none;
+}
