@@ -5,7 +5,7 @@ import products from "../products.json";
 import { useLocation, useNavigate } from "react-router";
 const limit = 10;
 
-const Product = () => {
+const Search = () => {
   const navigate = useNavigate();
   const [shownProducts, setShownProduct] = useState([]);
   const [filters, setFilters] = useState({
@@ -114,4 +114,4 @@ const Product = () => {
   );
 };
 
-export default Product;
+export default Search;
